@@ -1,0 +1,4 @@
+#!/bin/sh
+# Re-apply SQM after firewall restart
+sleep 5
+/jffs/scripts/sqm-deploy.sh

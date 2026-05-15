@@ -1,0 +1,2 @@
+#!/bin/sh
+(sleep 30; /jffs/scripts/sqm-deploy.sh; cru a sqm_watchdog '*/2 * * * * /jffs/scripts/sqm-watchdog.sh') &
